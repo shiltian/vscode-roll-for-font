@@ -1,0 +1,63 @@
+{
+  "name": "roll-for-font",
+  "displayName": "Roll for Font",
+  "description": "Randomly pick a font from your list and make it the editor font. Like gacha, but for monospace.",
+  "version": "0.0.1",
+  "license": "Apache-2.0",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "roll-for-font.roll",
+        "title": "Roll for Font: Roll"
+      }
+    ],
+    "configuration": {
+      "title": "Roll for Font",
+      "properties": {
+        "rollForFont.fontList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "List of fonts to roll from. If empty, falls back to the current editor.fontFamily list."
+        },
+        "rollForFont.exclusionList": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [],
+          "description": "Fonts to exclude from the roll (case-insensitive)."
+        },
+        "rollForFont.fontMap": {
+          "type": "object",
+          "default": {},
+          "description": "Map from font name to { fontSize?: number, lineHeight?: number }. Overrides editor settings when that font is chosen.",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "fontSize": {
+                "type": "number",
+                "description": "Font size to use for this font."
+              },
+              "lineHeight": {
+                "type": "number",
+                "description": "Line height to use for this font."
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      }
+    }
+  }
+}
