@@ -2,8 +2,29 @@
   "name": "roll-for-font",
   "displayName": "Roll for Font",
   "description": "Randomly pick a font from your list and make it the editor font. Like gacha, but for monospace.",
-  "version": "0.0.1",
+  "version": "1.0.0",
+  "publisher": "shiltian",
+  "author": {
+    "name": "Shilei Tian",
+    "url": "https://github.com/shiltian"
+  },
   "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shiltian/vscode-roll-for-font.git"
+  },
+  "homepage": "https://github.com/shiltian/vscode-roll-for-font#readme",
+  "bugs": {
+    "url": "https://github.com/shiltian/vscode-roll-for-font/issues"
+  },
+  "keywords": [
+    "font",
+    "random",
+    "editor",
+    "gacha",
+    "monospace",
+    "typography"
+  ],
   "engines": {
     "vscode": "^1.75.0"
   },
