@@ -31,6 +31,10 @@
   "categories": [
     "Other"
   ],
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
   "activationEvents": [],
   "main": "./src/extension.js",
   "contributes": {
